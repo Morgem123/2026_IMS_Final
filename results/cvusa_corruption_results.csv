@@ -1,0 +1,8 @@
+condition,family,severity,brightness_multiplier,recall_at_1_pct,recall_at_5_pct,recall_at_10_pct,recall_at_1_drop_pp
+Original,clean,none,,98.4692,,,0.0000
+Low-light mild (×0.6),low_light,mild,0.6,98.3341,99.5160,99.6285,0.1351
+Low-light moderate (×0.3),low_light,moderate,0.3,97.9851,99.3809,99.5385,0.4841
+Low-light severe (×0.1),low_light,severe,0.1,90.8712,96.2404,97.2310,7.5980
+Rain mild,rain,mild,,98.3791,99.5498,99.6398,0.0901
+Rain moderate,rain,moderate,,97.4111,99.1783,99.3922,1.0581
+Rain severe,rain,severe,,89.4192,95.9365,97.0621,9.0500
